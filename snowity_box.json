@@ -1,0 +1,4 @@
+{ "variants": {
+  "open=false": { "model": "snowity:block/snowity_box_closed" },
+  "open=true":  { "model": "snowity:block/snowity_box_open" }
+} }

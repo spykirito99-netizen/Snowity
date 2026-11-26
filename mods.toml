@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="snowity"
+version="1.0.0"
+displayName="Snowity"
+authors="SpyKirito_99"
+description='''
+A tiny snowball friend lives in a mysterious box. Be kind and he gives you gifts... make him angry and he eats you!
+Made by SpyKirito_99
+'''
+
+[[dependencies.snowity]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.snowity]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

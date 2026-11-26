@@ -1,0 +1,15 @@
+GET THE JAR WITHOUT INSTALLING ANYTHING (GitHub builds it for you)
+
+1. Make a free account at github.com and log in.
+2. Click the + (top right) -> New repository. Name it "snowity", click Create repository.
+3. On the new repo page click "uploading an existing file".
+4. Extract this zip on your PC. Open the folder and drag EVERYTHING inside it into the GitHub page
+   (including the hidden ".github" folder, the "src" folder, build.gradle, settings.gradle, gradle.properties).
+   Click "Commit changes".
+   If the ".github" folder does not upload: on GitHub click Add file -> Create new file, type
+   .github/workflows/build.yml  as the name, and paste the text from the file build.yml.
+5. Click the "Actions" tab. Wait 3-8 minutes until the build has a green check mark.
+6. Click the finished run -> scroll down to "Artifacts" -> download "snowity-jar".
+7. Unzip it: inside is snowity-1.0.0.jar. Put that jar into .minecraft/mods (Minecraft 1.20.1 with Forge).
+
+If the build shows a red X, click it, copy the red error text and send it to me.
